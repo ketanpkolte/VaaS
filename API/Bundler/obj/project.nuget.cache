@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "hbBZrFK+htI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PC\\Desktop\\Projects\\VaaS\\API\\Bundler\\Bundler.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\libgit2sharp\\0.31.0\\libgit2sharp.0.31.0.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\libgit2sharp.nativebinaries\\2.0.323\\libgit2sharp.nativebinaries.2.0.323.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.0-preview.6.25358.103\\microsoft.aspnetcore.openapi.10.0.0-preview.6.25358.103.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.openapi\\2.0.0-preview.29\\microsoft.openapi.2.0.0-preview.29.nupkg.sha512"
+  ],
+  "logs": []
+}

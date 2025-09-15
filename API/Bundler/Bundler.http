@@ -1,0 +1,6 @@
+@Bundler_HostAddress = http://localhost:5210
+
+GET {{Bundler_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
